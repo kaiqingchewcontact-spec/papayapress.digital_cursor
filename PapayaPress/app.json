@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "PapayaPress",
+    "slug": "PapayaPress",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "papayapress",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF8C42"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.papayapress.digital",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Use Face ID to quickly sign in to PapayaPress"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF8C42"
+      },
+      "package": "com.papayapress.digital",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "appTagline": "Fresh-pressed knowledge. Interactive learning, published daily.",
+      "subscriptionPrice": "$4.99/month",
+      "annualPrice": "$49/year"
+    }
+  }
+}
